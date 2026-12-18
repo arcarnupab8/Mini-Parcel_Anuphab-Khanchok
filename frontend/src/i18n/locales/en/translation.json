@@ -1,0 +1,135 @@
+{
+  "brand": {
+    "name": "Fakduai",
+    "descriptor": "Logistics"
+  },
+  "navigation": {
+    "workspace": "Workspace",
+    "dashboard": "Dashboard",
+    "parcels": "Parcel management"
+  },
+  "header": {
+    "language": "Language",
+    "thai": "ไทย",
+    "english": "English",
+    "workspace": "Operations workspace"
+  },
+  "pagination": {
+    "rowsPerPage": "Rows per page",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page",
+    "showing": "Showing",
+    "of": "of",
+    "items": "items"
+  },
+  "dashboard": {
+    "eyebrow": "OVERVIEW",
+    "title": "Dashboard",
+    "description": "A live view of parcel operations across your network.",
+    "total": "Total parcels",
+    "pending": "Pending",
+    "packed": "Packed",
+    "shipped": "Shipped",
+    "delivered": "Delivered",
+    "cancelled": "Cancelled",
+    "statusBreakdown": "Parcel status",
+    "statusDescription": "Current distribution across all parcels.",
+    "viewParcels": "View parcels",
+    "updated": "Live totals from the parcel service"
+  },
+  "parcels": {
+    "eyebrow": "OPERATIONS",
+    "title": "Parcel management",
+    "description": "Track, review, and manage every shipment in one place.",
+    "create": "Create parcel",
+    "filterStatus": "Filter by status",
+    "allStatuses": "All statuses",
+    "refresh": "Refresh",
+    "trackingNumber": "Tracking number",
+    "sender": "Sender",
+    "receiver": "Receiver",
+    "destination": "Destination",
+    "status": "Status",
+    "createdAt": "Created",
+    "actions": "Actions",
+    "viewDetails": "View details",
+    "loading": "Loading parcels",
+    "emptyTitle": "No parcels to show",
+    "emptyDescription": "Try another status filter or create your first parcel.",
+    "errorTitle": "Parcels could not be loaded",
+    "retry": "Try again",
+    "noDestination": "No destination provided"
+  },
+  "create": {
+    "eyebrow": "NEW SHIPMENT",
+    "title": "Create a parcel",
+    "description": "Add shipment details to start tracking this parcel.",
+    "trackingNumber": "Tracking number",
+    "trackingPlaceholder": "e.g. FDK-2025-00124",
+    "senderName": "Sender name",
+    "senderPlaceholder": "Enter sender's full name",
+    "receiverName": "Receiver name",
+    "receiverPlaceholder": "Enter receiver's full name",
+    "destination": "Destination",
+    "destinationPlaceholder": "City, province, or delivery address",
+    "required": "This field is required.",
+    "cancel": "Cancel",
+    "submit": "Create parcel",
+    "submitting": "Creating parcel…",
+    "success": "Parcel created successfully.",
+    "close": "Close dialog"
+  },
+  "detail": {
+    "eyebrow": "SHIPMENT DETAILS",
+    "title": "Parcel details",
+    "currentStatus": "Current status",
+    "createdAt": "Created",
+    "updatedAt": "Last updated",
+    "deliveryProgress": "Delivery progress",
+    "cancelledTitle": "Shipment cancelled",
+    "cancelledDescription": "This parcel was cancelled and will not continue through delivery.",
+    "advanceStatus": "Available status updates",
+    "changeTo": "Set status to {{status}}",
+    "updating": "Updating…",
+    "terminal": "This parcel has reached a final status.",
+    "loading": "Loading parcel details",
+    "errorTitle": "Parcel details could not be loaded",
+    "retry": "Try again",
+    "close": "Close parcel details",
+    "stepPending": "Pending",
+    "stepPacked": "Packed",
+    "stepShipped": "Shipped",
+    "stepDelivered": "Delivered",
+    "stepComplete": "Complete"
+  },
+  "status": {
+    "PENDING": "Pending",
+    "PACKED": "Packed",
+    "SHIPPED": "Shipped",
+    "DELIVERED": "Delivered",
+    "CANCELLED": "Cancelled"
+  },
+  "messages": {
+    "statusUpdated": "Parcel status updated to {{status}}."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you requested does not exist.",
+    "home": "Back to dashboard"
+  },
+  "errors": {
+    "network": "Unable to connect to the parcel service. Check your connection and try again.",
+    "requestFailed": "The request could not be completed ({{status}}). Please try again.",
+    "unexpected": "Something went wrong. Please try again.",
+    "duplicateTracking": "Tracking number “{{trackingNumber}}” is already in use.",
+    "invalidTransition": "That status update is not allowed. The parcel may have changed; refresh and try again.",
+    "notFound": "This parcel could not be found. Refresh the list and try again.",
+    "validation": "Some parcel details are invalid. Review the fields and try again."
+  },
+  "common": {
+    "dismiss": "Dismiss notification",
+    "loading": "Loading",
+    "notAvailable": "—"
+  }
+}
